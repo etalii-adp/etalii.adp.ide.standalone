@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A bullets body without the section the binding names (FBL 0.7, sections 6.2 and 6.3): it reads no topic, and the first add creates the section's heading at the end of the document, then writes the item into it, both at one offset; undo removes both.",
   "binding": "../topics.fbl#topics",
   "input": "plan.md",

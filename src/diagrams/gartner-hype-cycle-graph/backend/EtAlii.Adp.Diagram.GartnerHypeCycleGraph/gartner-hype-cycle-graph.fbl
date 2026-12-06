@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.1",
   "doc": "The Gartner hype cycle graph's .ghg body (definitions/diagrams/gartner-hype-cycle-graph.dis, gartner-hype-cycle-graph.md): ADP's own YAML, read and written through FBL instead of a hand-written parser and line splicer. Influences are bound as elements with reference attributes rather than as relations, because the module keeps an influence whose end names nothing and reports it (ghg.dangling-reference), where an FBL relation with a dangling end is not created at all (FBL §5.4). Each list rule's when refuses an item that is not a mapping, which the list's not-a-mapping rule then takes, so the module can say which list it is in, and its computed unknownKeys lists the keys the module does not read, which it reports while FBL keeps them. Months are written plain, so a year before 1 stays -3200-01 rather than being quoted.",
   "bindings": {

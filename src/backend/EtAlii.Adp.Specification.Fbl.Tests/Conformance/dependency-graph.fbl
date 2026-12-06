@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.5",
   "doc": "The dependency graph's .dgr body (definitions/diagrams/dependency-graph.dis, dependency-graph.md), as the standalone module embeds it: ADP's own YAML, written by hand as often as by the tool. A dependency is an element rule whose from and to are references by storedId, so a dependency whose end names no node is kept and reported by the definition's rules. Every rule reads the id as written as the host attribute storedId, and a dependency each end a second time as written, writtenFrom and writtenTo, for the rules that judge the ids as written. Every scalar is read as written (FBL 0.5). x and row are read as their text and typed by the definition, so a value that will not read is 0. There is no header, so a missing or other dependencies: line raises nothing. An entry that is not a mapping is read as Unreadable, kept and not drawn.",
   "bindings": {

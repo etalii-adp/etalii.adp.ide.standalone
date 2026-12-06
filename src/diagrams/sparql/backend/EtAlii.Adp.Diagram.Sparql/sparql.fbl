@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.2",
   "doc": "A SPARQL 1.1 query (definitions/diagrams/sparql-query.dis, sparql-query.md): a binding whose reader is a persistence plugin (section 11), because the query grammar, the prologue's prefixes, nested group patterns and property paths are no declared family. The plugin net.etalii.adp.w3c.sparqlQuery wraps the module's tokenizer and parser and delivers one record per entry with its span; it refuses every plan, and the binding is read-only, so the two stop a write independently. A .rq file is a SPARQL query wherever it is, so the claim is not shared. Positions are the registration's, written by the host's layout command, never by this binding.",
   "bindings": {

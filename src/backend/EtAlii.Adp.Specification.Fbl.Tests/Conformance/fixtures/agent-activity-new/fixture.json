@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A new activity file holds the binding's template, the header alone (spec 014 research R5). Each list is created at the end of the file with its first entry and removed with its last; a specification's tasks are created after its status. The user's part shows FBL 0.4: the first pin creates view and placements together and unpinning removes both, the switch creates view by itself, and a pin and a fold then add placements and groups at the end of view. All of it is undone back to the template and one edit redone.",
   "binding": "../../../../definitions/diagrams/agent-activity-diagram.fbl#aad",
   "input": "new.aad",

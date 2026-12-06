@@ -13,7 +13,7 @@
     "assessments": { "description": "The assessments of the Assessments section, in the order of the file.", "type": "array", "items": { "$ref": "#/$defs/Assessment" } }
   },
   "required": ["ded", "designer", "items", "assessments"],
-  "allOf": [{ "$ref": "https://etalii.net/adp/ded/schema/0.1/ded.schema.json#/$defs/Definition" }],
+  "allOf": [{ "$ref": "https://akmeon.net/ded/schema/0.1/ded.schema.json#/$defs/Definition" }],
   "additionalProperties": false,
   "$defs": {
     "ItemNumber": {

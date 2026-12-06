@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.14",
   "doc": "Refused by FBL 0.14, section 14.1, step 6: the rule lane reads the members of the object lanes by the capture lane and adds one, but binds no attribute to {capture: lane}, so an add has no key to write the new member under (section 6.2). The same rule with its key attribute loads.",
   "bindings": {

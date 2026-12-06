@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/desl/schema/0.1/desl.schema.json#/$defs/Specification",
+  "$schema": "https://akmeon.net/desl/schema/0.1/desl.schema.json#/$defs/Specification",
   "desl": "0.2",
   "doc": "The Hierarchical Requirement Designer: the requirements of one subject as nested boxes, kept in one Markdown file a person and an agent both read and write, specified by etalii.adp's spec 028.",
   "language": {

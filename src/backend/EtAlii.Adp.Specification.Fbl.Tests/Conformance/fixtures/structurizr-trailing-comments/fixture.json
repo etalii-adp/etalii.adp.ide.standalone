@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 4.9 (comments, rule 2), FR-001: a // or # comment after a statement is its trailing comment and part of no value, so a set changes the bytes of the value's argument only; a // or # inside quotes is part of the string. The input is etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/findings/trailing-comments.dsl at ad1a4680a, byte for byte.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "trailing-comments.dsl",

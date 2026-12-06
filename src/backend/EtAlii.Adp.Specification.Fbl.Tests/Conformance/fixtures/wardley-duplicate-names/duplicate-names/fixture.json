@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 8.6 (ordinal), FR-028, edge case 19: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/duplicate-names.owm at ad1a4680a, unchanged, with a registration and an identities file written here in the form the tool writes (the transcript of etalii.adp.ide.standalone's Parity tests at that commit lists its nine kinds and keys; the ids are this fixture's). Kettle and Power each stand twice: the holders of one kind and key are counted in reading order, and the second of each is keyed with the ordinal, 'Kettle', U+001F, '2' and a tab, as the tool keys it, so each holder has an id of its own. A move of the second Kettle writes the body alone.",
   "binding": "../../../wardley-map.fbl#map",
   "input": "duplicate-names.adp",

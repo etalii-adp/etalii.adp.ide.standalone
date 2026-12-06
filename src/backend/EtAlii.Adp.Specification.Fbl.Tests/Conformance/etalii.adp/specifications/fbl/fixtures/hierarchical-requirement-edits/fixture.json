@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Edits of a requirement document (hierarchical-requirement.fbl#markdown), CRLF endings, in which an agent wrote a second REQ-0002 into ITEM-0002. Line 2 is the mark line: the document's attributes lastItem ITEM-0003 and lastRequirement REQ-0006 (DESL 5.2, 5.3.5), named here since a fixture's read has no place for them; REQ-0005 and REQ-0006 were deleted, and their numbers are not given again. The first holder of REQ-0002, line 11, keeps the id; the second, line 14, is reported by std.duplicateId, listed under the same id and ephemeral (DESL 5.3.4). Each edit is followed by its undo, so every edit starts from the input. An edit while an entry is REQ-NEW is numbering/ beside this one, and the mark line written again is no-mark/, since a fixture has one input.",
   "binding": "../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "web-shop.md",

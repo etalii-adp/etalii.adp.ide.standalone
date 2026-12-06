@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.13, sections 4.9 (Several items in one node) and 6.3 (An item of a slot with split), FR-038: one quoted argument holds several tags cut at its commas, each without the white space around it, an empty piece being no tag, and a set of the tags writes the difference into the argument by splices, so that every byte of a tag it keeps, and between two tags it keeps, stays. Written here for spec 066, gap 16 of the C4 companions; structurizr-split-tags reads the C4 tool's own tags-in-block.dsl.",
   "binding": "labels.fbl#labels",
   "input": "labels.txt",

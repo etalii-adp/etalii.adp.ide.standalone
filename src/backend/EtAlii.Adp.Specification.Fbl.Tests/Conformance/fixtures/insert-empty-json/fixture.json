@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "An add with empty attributes applies each attribute binding's empty rule, with a set's defaults (FBL 0.6, sections 5.2, 6.2 and 6.4), in the json family. Four string attributes: kept (empty keep), removed (empty remove), refused (empty refuse) and undeclared (no empty, so keep, the default for strings). An add that gives refused its empty value is refused; the same add without refused writes \"kept\": \"\" and the same for undeclared, and leaves removed out; an add that gives no attribute writes the id alone. The new entries have the same keys as in ../insert-empty-yaml/, the same adds in YAML.",
   "binding": "cards.fbl#cards",
   "input": "deck.json",

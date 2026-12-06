@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Every flow statement and word as the binding reads it. Of two flow statements each is read; the definition lets the last that states a key win for that key. A variable's words are never its label, with or without one.",
   "binding": "../../causal-loop-diagram.fbl#cld",
   "input": "flow-read.cld",

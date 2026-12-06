@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 4.9 (comments, FBL 0.11), FR-001: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/trailing-comments.owm at ad1a4680a, unchanged. A comment trails every kind of statement and is read as no part of it: '(market)' inside the comment after Kettle is no decorator, and the url definition's address is https://example.com/grid.owm whole, since the address is one token that starts before the // of the scheme and runs past it, so the comment terminal is never a candidate there. 'pipeline Kettle // after a pipeline' with { on the next line owns that block. A set of the link's context and of the address-bearing submap's coordinates keeps each comment.",
   "binding": "../../../wardley-map.fbl#map",
   "input": "trailing-comments.owm",

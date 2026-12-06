@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A requirement document, CRLF endings, to which an agent added three entries as text, written REQ-NEW, ITEM-NEW and REQ-NEW in place of a number. Each has no usable id and is reported by std.missingId (DESL 5.3.5); under missing: assign it is read with a new id held in memory, in reading order (DESL 5.3.4, 10.2): REQ-0004 for line 9 and REQ-0005 for line 11, each one more than the higher of the mark REQ-0003 and the highest requirement number in the document, which the first new id raises for the second; ITEM-0003 for line 10, after the mark ITEM-0002. ITEM-NEW holds REQ-NEW, so the parent of REQ-0005 is ITEM-0003. The mark line gives the document's attributes lastItem ITEM-0002 and lastRequirement REQ-0003, named here since a fixture's read has no place for them.",
   "binding": "../../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "web-shop.md",

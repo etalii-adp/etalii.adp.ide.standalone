@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A new job document created from the binding's template (databricks.fbl#configuration, template.byOrigin for databricks/job; FBL 0.10, sections 13 and 15.3; spec 066, User Story 2, scenario 8). The input is what the template writes for a file named My_Job.yml: {key:lower} gives the key my_job, where {key} would give My_Job, and {base} the name My_Job. The validator writes the template and compares it with the input; read and steps are those of the job reading.",
   "binding": "../../databricks.fbl#configuration",
   "input": "My_Job.yml",

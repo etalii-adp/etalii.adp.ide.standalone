@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.15, section 4.9 (Further slots and a value above the entry), for etalii.adp spec 068 (finding B8, written here): a relationship written without a source inside an element's block is read from that element, through `from`'s further slot `../identifier`, as Structurizr reads it, in a person's block and in a container's alike; one inside the block of a declaration without an identifier is kept with `from` unset. The tool types map Relationship onto a relation, so `read` lists the elements only, and the steps show the source read: setting `from` of the relationship in u's block to the value it reads is written where it was read, where with no source read the slot would be absent and the set refused. Renaming the element replaces its identifier once: the reference rewrite of the relationship that reads it is the same splice (section 6.4), and the relationship written with a source is rewritten as before. Saving without an edit writes the bytes that were read.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "sourceless.dsl",

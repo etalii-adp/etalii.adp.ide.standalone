@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.13",
   "doc": "Refused by FBL 0.13, section 14.1, step 6: the attribute members cuts its argument into items at the text '\\\\,' (split), which holds the backslash its escape writes before a quote, so cutting before the escapes are resolved would give other items than cutting after (section 4.9). The same slot with split ',' loads.",
   "bindings": {

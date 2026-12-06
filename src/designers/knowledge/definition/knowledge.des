@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/desl/schema/0.1/desl.schema.json#/$defs/Specification",
+  "$schema": "https://akmeon.net/desl/schema/0.1/desl.schema.json#/$defs/Specification",
   "desl": "0.5",
   "doc": "The Knowledge designer: ADP's first designer, specified by the standalone specification `knowledge-designer` and by etalii.adp's spec 013.",
   "language": {

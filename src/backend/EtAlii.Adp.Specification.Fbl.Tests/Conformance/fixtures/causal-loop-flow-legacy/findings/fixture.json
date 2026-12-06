@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A .cld written before the flow properties: read and saved without an edit, it is byte-identical (FR-029).",
   "binding": "../../../causal-loop-diagram.fbl#cld",
   "input": "findings.cld",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 4.9 (segments in any order), FR-024: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/lenient-trailer.owm at ad1a4680a, unchanged. What follows a component's coordinates is segments in any order, each read by its node wherever it stands: inertia, 'label [-30, 12]' and '(build)' in one order on Ordered, 'label[ 5 , -7 ]' and '( market )' glued and spaced on Spaced, 'inertia(buy)' glued on Glued, 'url( linkedMap )' before '(ecosystem)' on Linked, and 'inertial', a word that is no segment, on Lookalike. Keywords are read in any case (COMPONENT, Component). A set of one segment changes only its own bytes.",
   "binding": "../../../wardley-map.fbl#map",
   "input": "lenient-trailer.owm",

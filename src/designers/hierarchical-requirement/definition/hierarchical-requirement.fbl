@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.7",
   "doc": {
     "summary": "The Markdown binding of the Hierarchical Requirement Designer (hierarchical-requirement.des), in the bullets family (FBL section 4.8).",

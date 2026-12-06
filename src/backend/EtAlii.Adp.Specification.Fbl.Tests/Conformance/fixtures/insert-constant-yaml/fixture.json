@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "An insert writes its rule's constants (FBL 0.8, section 6.2), in the yaml family. The body holds a task and a note in one list, told apart by type. An add of a task writes type: task second, as keys names it; its undo and redo; an add of a note writes its three constants after its keys; a set leaves a constant as it is. ../insert-constant-yaml-read/ reads the body the last step leaves, and ../insert-constant-json/ is the same in the json family.",
   "binding": "board.fbl#board",
   "input": "board.yaml",

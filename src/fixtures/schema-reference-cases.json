@@ -108,17 +108,17 @@
     },
     {
       "name": "an address ADP bundles a schema for",
-      "reference": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json",
+      "reference": "https://akmeon.net/disl/schema/0.2/disl.schema.json",
       "document": ["definitions", "mindmap.dis"],
-      "bundled": ["https://etalii.net/adp/disl/schema/0.2/disl.schema.json"],
-      "expected": { "kind": "bundled", "id": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json" }
+      "bundled": ["https://akmeon.net/disl/schema/0.2/disl.schema.json"],
+      "expected": { "kind": "bundled", "id": "https://akmeon.net/disl/schema/0.2/disl.schema.json" }
     },
     {
       "name": "a bundled address with an empty fragment",
-      "reference": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json#",
+      "reference": "https://akmeon.net/disl/schema/0.2/disl.schema.json#",
       "document": ["definitions", "mindmap.dis"],
-      "bundled": ["https://etalii.net/adp/disl/schema/0.2/disl.schema.json"],
-      "expected": { "kind": "bundled", "id": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json" }
+      "bundled": ["https://akmeon.net/disl/schema/0.2/disl.schema.json"],
+      "expected": { "kind": "bundled", "id": "https://akmeon.net/disl/schema/0.2/disl.schema.json" }
     },
     {
       "name": "an empty reference",

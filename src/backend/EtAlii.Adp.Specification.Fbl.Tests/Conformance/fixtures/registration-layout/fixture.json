@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "An .adp registration is written by the same rules: the first placement creates the layout block, positions are kept sorted by id, and undo removes the block again.",
   "binding": "../../timeline.fbl#timeline",
   "input": "roadmap.adp",

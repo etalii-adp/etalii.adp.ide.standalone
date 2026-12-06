@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A requirement document whose line 1, the envelope, an agent has removed, with CRLF endings. The binding's header is required, so a body whose line 1 does not match it is unreadable (FBL 5.6, 7.5): it opens as an empty, read-only model with one finding, std.unparseable, located at the problem, line 1, which replaces every other finding (DESL 6.3, Parse failure), and it is never written (FBL 6.6). The bullets are not read, though they are well-formed. Such a file is not claimed by routing, since the claim's marker is the envelope (FBL 12): it reaches the binding through a registration that names it as its body, or when an open document is read again after the change, which keeps the last readable model on screen, read-only (FBL 7.3).",
   "binding": "../../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "web-shop.md",
