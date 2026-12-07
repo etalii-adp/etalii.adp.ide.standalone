@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://etalii.net/adp/definitions/designers/hierarchical-requirement.schema.json",
+  "$id": "https://akmeon.net/definitions/designers/hierarchical-requirement.schema.json",
   "title": "Requirement document",
   "description": "The requirement document of the Hierarchical Requirement Designer (etalii/hierarchical-requirement), a DED 0.2 definition in Markdown, in the JSON form it is read into (hierarchical-requirement.md, The JSON form): the envelope's two values from line 1, the two marks from line 2, the items of the Requirements section as a tree, and the bullets of the Assessments section. The file itself is Markdown, not JSON; this is what it means. What a reading reports beside it (an unreadable bullet, a duplicate number, a mention or an assessment that names nothing, a requirement out of place) is not in this form: an entry that cannot be read, or that stands where it cannot, is left out of it, and a finding reports it.",
   "type": "object",
@@ -13,7 +13,7 @@
     "assessments": { "description": "The assessments of the Assessments section, in the order of the file.", "type": "array", "items": { "$ref": "#/$defs/Assessment" } }
   },
   "required": ["ded", "designer", "items", "assessments"],
-  "allOf": [{ "$ref": "https://etalii.net/adp/ded/schema/0.1/ded.schema.json#/$defs/Definition" }],
+  "allOf": [{ "$ref": "https://akmeon.net/ded/schema/0.1/ded.schema.json#/$defs/Definition" }],
   "additionalProperties": false,
   "$defs": {
     "ItemNumber": {

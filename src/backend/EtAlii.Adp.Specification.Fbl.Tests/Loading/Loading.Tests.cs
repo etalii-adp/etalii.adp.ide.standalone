@@ -414,7 +414,7 @@ public class LoadingTests
         var timeline = Vendored("timeline.fbl", out _)["timeline"];
 
         // Assert: each value as the vendored document declares it.
-        Assert.Equal("0.2", helmVersion);
+        Assert.Equal("0.21", helmVersion);
         Assert.Equal("Helm chart", helm.Title);
         Assert.Empty(helm.Claims.Suggest);
         Assert.Equal(["softwareSystem", "container", "component", "deploymentNode"], structurizr.AllRules.Where(r => r.Opens).Select(r => r.Name));

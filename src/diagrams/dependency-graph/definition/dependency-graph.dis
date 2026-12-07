@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json#/$defs/Specification",
+  "$schema": "https://akmeon.net/disl/schema/0.2/disl.schema.json#/$defs/Specification",
   "disl": "0.12",
   "language": {
     "id": "net.etalii.adp.generic.dependencies",
@@ -17,7 +17,7 @@
     },
     "authors": [ { "name": "Peter Vrenken" } ],
     "license": "Apache-2.0",
-    "homepage": "https://etalii.net/adp",
+    "homepage": "https://akmeon.net",
     "icon": "mdi-graph-outline",
     "fileExtension": "dgr",
     "requires": { "conformance": "standard", "features": ["placement.bound", "edge.bezier", "label.parse"] }

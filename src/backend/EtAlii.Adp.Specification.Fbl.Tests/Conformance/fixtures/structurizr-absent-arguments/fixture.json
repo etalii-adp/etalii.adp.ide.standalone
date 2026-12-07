@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 4.9 (Writing, an absent part), FR-006 and FR-007: positional arguments written where they are absent, from the C4 module's C4AppendedArgument cases, written here. On 'container \"Web\" // c' the technology is written right after the last present argument and before the comment, the empty description padded before it; on 'softwareSystem \"S\" {' a set and a written part leave the block's opening and its bytes; on 'container \"API\" \"\"' the technology follows the empty description, which is not padded again, and clearing it again leaves the empty description before it.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "absent.dsl",

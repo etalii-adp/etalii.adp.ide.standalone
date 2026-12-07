@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "The timeline body with CRLF endings, a comment and an unmodelled key: a save without change, then every kind of write the timeline makes, then undo back to the input.",
   "binding": "../../timeline.fbl#timeline",
   "input": "roadmap.tml",

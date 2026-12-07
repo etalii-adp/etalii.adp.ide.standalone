@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 8.7, FR-010: the legacy layout of etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/findings/sidecar-keys.dsl at ad1a4680a, its sidecar-keys.layout.json with one entry added, \"alpha\" after \"ALPHA\" (the change from the copy), so that two keys of one view match one id. The registration has no layout: block and no view header, so the reading shows the first landscape view, 'Landscape', whose object the file keys 'landscape', matched ignoring case; ALPHA applies to alpha, the later alpha is reported fbl.duplicate-key and gone, which names no element, fbl.stale-view-data. A move writes x and y in the shortest form and prunes gone in the same edit; the duplicate and the 'Unknown view' object are not touched.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "sidecar-keys.adp",

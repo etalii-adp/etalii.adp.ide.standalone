@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Declared blocks of a registration (FBL 0.7, sections 6.1, 7.1, 8.1, 8.4, 8.5 and 15.3), through the binding beside it, tasks.fbl: tags kept, collapsed ordinal, keyed by ids and outside the history, filters kept. The input is plan.adp, whose body week.tasks holds the tasks t1, t2 and t3, and whose collapsed: block holds a stale entry for t9. The steps: the stale entry pruned with the first write, an ordinal insert, the first setting of a block creating it after the headers and another after the block before it, an insert after the last entry and at an index, and a move in a kept block, writes outside the history passed by an undo and a redo whose offsets they move, a refused value with ': ', and the undo of every step in the history. The registration keeps CRLF.",
   "binding": "tasks.fbl#tasks",
   "input": "plan.adp",

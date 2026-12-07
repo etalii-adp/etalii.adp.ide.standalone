@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 4.9 (Views), FR-012, written here: a block rule's insert adds one of its entries, a container view, at the end of the views block, from its emit, every line of the emit after the first indented like the view before it; the new view produces no element and creates no registration, and the undo removes it. The add names the block rule, containerView, as its type, and gives the values of the emit's placeholders as its attributes.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "shop.dsl",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.10",
   "doc": "Refused by FBL 0.10, section 14.1, step 6: the rule pipeline is read for the reading databricks/pipelines, which is not one of the binding's claims.origins (section 5.1), so no reading would ever read it. The rule resource lists a claimed origin and the registration's resource.byOrigin names only claimed origins, so this document is refused for the one reason this sentence names.",
   "bindings": {

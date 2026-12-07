@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "The knowledge file in YAML, with CRLF endings and a comment: reading, then one step for every kind of edit the Knowledge designer makes, each with its exact splices, then undo back to the input.",
   "binding": "../../../../definitions/designers/knowledge.fbl#yaml",
   "input": "cities.yaml",

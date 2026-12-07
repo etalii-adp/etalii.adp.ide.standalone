@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "An insert adds a member to a json object, named by the key the add gives the attribute bound to the capture its rule's at ends in (FBL 0.14, section 6.2; spec 066, FR-039): written after the last member with the separator before it, refused for a key the object holds or none, and removed with one separator. Written here; databricks-resource-add/ shows the same construct in yaml through databricks.fbl.",
   "binding": "lanes.fbl#lanes",
   "input": "lanes.json",

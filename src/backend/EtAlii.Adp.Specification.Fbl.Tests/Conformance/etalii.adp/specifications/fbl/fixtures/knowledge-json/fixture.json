@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "The knowledge file in JSON, with CRLF endings, one line per property, view and row: reading, then one step for every kind of edit, each with its exact splices, then undo back to the input. A list written on one line is created with its first item as its opening, the item and its closing, at one offset, and removed with its last item the same way (FBL 6.2).",
   "binding": "../../../../definitions/designers/knowledge.fbl#json",
   "input": "cities.json",

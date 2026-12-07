@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Every flow property set from absent, in a CRLF file (specs/074-desktop-cld-flow-export, contracts/cld-flow-statements.md). Each edit is one splice, and every other byte stays.",
   "binding": "../../causal-loop-diagram.fbl#cld",
   "input": "flow-set.cld",

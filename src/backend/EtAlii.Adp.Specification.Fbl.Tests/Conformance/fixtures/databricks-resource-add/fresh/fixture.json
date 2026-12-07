@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A pipeline added to a bundle file that has no resources (databricks.fbl#configuration; FBL 0.14, section 6.2; spec 066, FR-039). Its body is the document of etalii.adp.ide.standalone's BundleWriter test AddResourceSkeleton_OnAFileWithoutResources_CreatesTheSection at edbddc92e (src/diagrams/databricks/backend/EtAlii.Adp.Diagram.Databricks.Tests/BundleWriter.Tests.cs), its text byte for byte.",
   "binding": "../../../databricks.fbl#configuration",
   "input": "fresh.adp",

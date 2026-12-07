@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A requirement document, CRLF endings, written by hand without the mark line: line 2 is the title. No statement matches the rule marks, so the document has no Marks entry and the marks lastItem and lastRequirement have no value, which reads as no mark: the count continues from the highest number in the document (DESL 5.3.5). REQ-NEW on line 8 is reported by std.missingId and read as REQ-0003, after the highest requirement number REQ-0002. A missing mark line is not reported. Each edit is followed by its undo.",
   "binding": "../../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "web-shop.md",

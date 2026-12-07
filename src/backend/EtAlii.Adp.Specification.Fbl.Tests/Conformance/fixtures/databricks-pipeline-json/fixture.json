@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "JSON separators: a new last item gives the previous one its comma; removing the last item takes the comma off the new last one; a key the object lacks is refused rather than spliced.",
   "binding": "../../databricks-pipeline.fbl#settings",
   "input": "sales.json",

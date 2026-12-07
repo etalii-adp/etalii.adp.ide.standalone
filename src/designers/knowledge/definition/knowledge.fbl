@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.23",
   "doc": "The knowledge file of the Knowledge designer (definitions/designers/knowledge.des, knowledge.md): one table of typed properties, rows and views, in YAML, JSON or XML, one binding per format family. Every knowledge file is a DED definition: it opens with `ded` and `designer`, which are also the marker that lets a host recognise it without a registration. The file is ADP's own; its document id is the envelope's `id` (DED 0.3, FBL section 17.2), every id is stored in it, a cell names its property by id and holds its value under a key named for its type, and several values are several entries.",
   "bindings": {

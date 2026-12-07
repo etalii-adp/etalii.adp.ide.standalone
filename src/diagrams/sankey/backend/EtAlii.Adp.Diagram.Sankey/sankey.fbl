@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.5",
   "doc": "The Sankey diagram's .skv body (definitions/diagrams/sankey.dis, sankey.md): ADP's own YAML, read through FBL by the Sankey module (sankey-disl-fbl). Every slot is read as the text it was written with, so an id written 007 and a name written on stay what the author wrote, and the module's reader turns a number's text into its value as it always has, reporting one that will not read without losing its entry (gap 2). A flow is an element with reference attributes rather than a relation, so a flow whose end names no node is kept and reported (B6), and it has no id rule (B7): the definition derives its id. Every entry carries the keys the module does not read as unknownKeys (B4), and the written text of every member as written, from which the module reads an entry written as a flow mapping, whose members no key slot binds (B16). An entry of nodes or flows that is not a mapping is taken by the Unreadable rule behind its list's rule (B5). No header is declared (B10).",
   "bindings": {

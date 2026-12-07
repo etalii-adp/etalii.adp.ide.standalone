@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A Databricks job file: dependencies created and removed with their depends_on container, a rename that follows every reference, and a key removed when its value empties.",
   "binding": "../../databricks-job.fbl#job",
   "input": "nightly_ingest.yml",

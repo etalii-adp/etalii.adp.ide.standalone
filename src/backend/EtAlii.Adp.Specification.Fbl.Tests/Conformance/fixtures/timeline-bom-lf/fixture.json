@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A byte-order mark, LF endings, four-space sequence indentation, single quotes and no final newline all survive, and new text copies them.",
   "binding": "../../timeline.fbl#timeline",
   "input": "odd.tml",
