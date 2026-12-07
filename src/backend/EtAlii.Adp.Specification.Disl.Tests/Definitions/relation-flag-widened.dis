@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/disl/schema/0.2/disl.schema.json#/$defs/Specification",
+  "$schema": "https://akmeon.net/disl/schema/0.2/disl.schema.json#/$defs/Specification",
   "disl": "0.6",
   "doc": "Refused by DISL section 4.7, relation flags: `Strong` states `allowParallel: true`, which widens the `false` of its supertype `Link`. A relation type may only narrow a flag it inherits.",
   "language": {

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.4",
   "doc": "The activity file of the Agent activity diagram (agent-activity-diagram.dis, agent-activity-diagram.md): ADP's own YAML, written by agents and by ADP. Five lists of elements; tasks are entries of a specification and pull requests entries of a location. A relation is a key on the element at its 'one' end, bound as a reference by id, from which the specification derives the drawn line. The user's part is the top-level mapping view, holding showArchived, placements and groups; FBL 0.4 creates view with the first of them and removes it with the last (research R3 of etalii.adp spec 014). Each list rule's when refuses an item that is not a mapping, which that list's not-a-mapping rule then takes, and its computed unknownKeys lists the keys the diagram does not read, which it reports while FBL keeps them.",
   "bindings": {
