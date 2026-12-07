@@ -3,7 +3,7 @@
 # commit the gates judged - and refuses anything else. gate.sh prints this command as its last
 # line; run it yourself, in the foreground, straight after.
 #
-#   bash C:/git/EtAlii.Adp/.github/tools/gate/land.sh <base> <merged>
+#   bash C:/git/adp/etalii.adp.ide.standalone/.github/tools/gate/land.sh <base> <merged>
 #
 #   base     the develop commit the merge was made onto (gate.sh's GATED_ON_BASE)
 #   merged   the merged commit the gates ran on (gate.sh's MERGED)

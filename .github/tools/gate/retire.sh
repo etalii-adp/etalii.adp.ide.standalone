@@ -1,7 +1,7 @@
 #!/bin/bash
 # Retires a worktree without making a husk.
 #
-#   bash C:/git/EtAlii.Adp/.github/tools/gate/retire.sh <name>
+#   bash C:/git/adp/etalii.adp.ide.standalone/.github/tools/gate/retire.sh <name>
 #
 #   name   the worktree's directory name under .claude/worktrees/
 #

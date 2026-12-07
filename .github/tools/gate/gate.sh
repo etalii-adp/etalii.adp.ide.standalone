@@ -4,7 +4,7 @@
 # command that fast-forwards develop to exactly the commit that was gated - run it yourself, in
 # the foreground.
 #
-#   bash C:/git/EtAlii.Adp/.github/tools/gate/gate.sh <scratch> <branch> <identity> "<message>"
+#   bash C:/git/adp/etalii.adp.ide.standalone/.github/tools/gate/gate.sh <scratch> <branch> <identity> "<message>"
 #
 #   scratch   your own scratch worktree's name, mrg<N> - created detached if absent, never shared:
 #             a second chain in the same tree would reset the first one's merge under it

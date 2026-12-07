@@ -1,7 +1,7 @@
 #!/bin/bash
 # Is a gate running, and on which base? Run it before you move develop.
 #
-#   bash C:/git/EtAlii.Adp/.github/tools/gate/who-is-gating.sh
+#   bash C:/git/adp/etalii.adp.ide.standalone/.github/tools/gate/who-is-gating.sh
 #
 # A develop commit competes with a running gate exactly as another gate does: the gate takes
 # develop's tip as its base and refuses to land onto a moved develop, so a commit straight to
