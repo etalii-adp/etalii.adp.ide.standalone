@@ -26,7 +26,7 @@ Full rules and reasoning: [processes.md, *Chat naming*](docs/steering/processes.
 
 **Anything that changes the repository's files happens in a dedicated worktree** (`.claude/worktrees/<name>/`, short name) on a branch named `features/<name>`, never in the main checkout, because several sessions share its index. That is implementation, documentation fixes under `docs/`, and structural or complexity work alike — all of it goes through a branch, the four gates and a pull request. The one branch name outside `features/` is `claude/<name>`, which Claude's cloud sessions are handed by their harness; it follows the same pull-request rule.
 
-**Specification documents are not written here at all**: they are Spec Kit features in etalii.adp (see *Specifications*). Retire a worktree with `bash C:/git/EtAlii.Adp/.github/tools/gate/retire.sh <name>` once its pull request is merged — never one another session is working in, and never with `--force`. It refuses uncommitted or unlanded work and removes `node_modules` first, so no husk is left.
+**Specification documents are not written here at all**: they are Spec Kit features in etalii.adp (see *Specifications*). Retire a worktree with `bash C:/git/adp/etalii.adp.ide.standalone/.github/tools/gate/retire.sh <name>` once its pull request is merged — never one another session is working in, and never with `--force`. It refuses uncommitted or unlanded work and removes `node_modules` first, so no husk is left.
 
 Full rules and reasoning, including the half-removed-worktree hazard: [processes.md, *Where work happens*](docs/steering/processes.md#where-work-happens) and [*Retiring a worktree*](docs/steering/processes.md#retiring-a-worktree).
 
@@ -38,7 +38,7 @@ Commit with an explicit pathspec - `git commit -F msg -- <paths>` - naming files
 
 1. Run the four gates in the worktree and make them exit zero (see *Running the backend tests*).
 2. Push the `features/<name>` branch from the worktree to `origin` and open a pull request into `develop`. CI (`.github/workflows/build.yml`) runs the same four gates on it.
-3. When the pull request is approved and merged, delete the branch locally and on `origin`, and retire the worktree with `retire.sh` (see *Git worktrees*). `retire.sh` checks the branch against the main checkout's local `develop`, so bring that up to date first with `git -C C:/git/EtAlii.Adp pull --ff-only`; merge the pull request with a merge commit rather than a squash, which the check cannot follow. A pull request closed without merging is the user's call to clean up, because `retire.sh` rightly refuses its unlanded commits.
+3. When the pull request is approved and merged, delete the branch locally and on `origin`, and retire the worktree with `retire.sh` (see *Git worktrees*). `retire.sh` checks the branch against the main checkout's local `develop`, so bring that up to date first with `git -C C:/git/adp/etalii.adp.ide.standalone pull --ff-only`; merge the pull request with a merge commit rather than a squash, which the check cannot follow. A pull request closed without merging is the user's call to clean up, because `retire.sh` rightly refuses its unlanded commits.
 
 Nothing reaches `develop` except through a merged pull request, apart from the specification documents named under *Git worktrees*. The local-merge rules in processes.md - `gate.sh`, `land.sh`, the scratch `mrg<N>` trees - describe the process this replaces and no longer apply.
 
