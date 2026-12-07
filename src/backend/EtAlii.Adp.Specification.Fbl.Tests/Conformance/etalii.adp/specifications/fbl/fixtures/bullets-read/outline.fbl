@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.7",
   "doc": "The binding of this fixture alone (FBL 0.7, section 4.8): the bullets family. A Markdown outline whose list items under the heading Outline are topics, written '[id] title' with their notes in the item's continuation and their subtopics nested by indentation, and one statement, 'Owner: login', read anywhere outside a list item.",
   "bindings": {

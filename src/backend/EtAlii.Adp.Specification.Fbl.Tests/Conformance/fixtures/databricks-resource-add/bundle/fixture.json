@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A job and a pipeline added to a Databricks bundle as members of the mappings resources.jobs and resources.pipelines, each named by its key, and a job removed (databricks.fbl#configuration, the jobResource and pipelineResource rules; FBL 0.14, section 6.2; spec 066, FR-039). The input is the bundle reading's registration; its body, bundle.yml, is etalii.adp.ide.standalone's src/diagrams/databricks/backend/EtAlii.Adp.Diagram.Databricks.Tests/Fixtures/bundle.yml at edbddc92e, byte for byte (CRLF), the file BundleWriter.AddResourceSkeleton is tested on there: a new job sits with the jobs, not at the end of the file, and arrives with a starter task.",
   "binding": "../../../databricks.fbl#configuration",
   "input": "bundle.adp",

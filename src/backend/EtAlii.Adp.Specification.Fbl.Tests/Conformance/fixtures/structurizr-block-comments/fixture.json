@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 4.9 (comments, rule 3), FR-004: a block comment over three lines holding a declaration, a relationship and a brace reads as nothing; '/* before */ t = ...' and the statements with a comment after or inside them are read as if it were not there. The comment starts its line and lies directly above s, so it is s's leading comment: removing s takes it, with s's trailing '/* a brace { inside a comment */', and by cascade the relationships that name s. The input is etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/findings/block-comments.dsl at ad1a4680a, byte for byte.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "block-comments.dsl",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 4.9, FR-003: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/brace-ending-statements.owm at ad1a4680a, unchanged. Only what the grammar reads as a block opens one, and only a pipeline does: the { that ends the title, a trailing comment and a link's context is a byte of one token and opens nothing, a note's text holds one, and the { alone on line 6 stands where a statement may start and opens nothing either, so no block is open and the braces balance in the reading's terms. The } alone on line 8 closes nothing and is reported as fbl.unmatched-close, the one line the tool reports too; its lines and the { are kept byte for byte. The tool's six identities are the six elements with an identity kind.",
   "binding": "../../wardley-map.fbl#map",
   "input": "brace-ending-statements.owm",

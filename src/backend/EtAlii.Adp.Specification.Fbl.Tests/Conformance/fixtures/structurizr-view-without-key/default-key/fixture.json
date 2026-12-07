@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, sections 4.9 (Views) and 9.3, FR-008: a view written without a key has the key the binding's block rule gives it, the view kind's name for a component view, so a component reading whose registration names 'COMPONENT', matched ignoring case, shows 'component web { include * }' of etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/findings/view-without-key.dsl at ad1a4680a, scoped to web.",
   "binding": "../../../structurizr.fbl#workspace",
   "input": "views.adp",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.13",
   "doc": "Refused by FBL 0.13, section 14.1, step 6: the attribute title cuts its argument into items at its commas (split), and the tool type it is read for, systems/causal-loop-diagram, declares a Loop's title single-valued, so the items have no attribute to hold them (sections 4.9, 5.2). The same slot without split loads.",
   "bindings": {

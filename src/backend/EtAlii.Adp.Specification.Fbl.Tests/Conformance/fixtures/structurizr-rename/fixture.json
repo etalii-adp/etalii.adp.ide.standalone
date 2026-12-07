@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11 (section 5.7 in the grammar family), FR-001 and FR-032: renaming the container web of etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/comments-everywhere.dsl at ad1a4680a rewrites its identifier and every relationship that names it, one rewrite-reference each, in one edit; the comments on and around those lines are kept, and the undo puts every byte back.",
   "binding": "../../structurizr.fbl#workspace",
   "input": "comments-everywhere.dsl",

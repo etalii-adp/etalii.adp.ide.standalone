@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "The edits of the bullets family (FBL 0.7, sections 4.8, 5.5 and 6.3) on a Markdown file with LF endings: topics nested by indentation under the heading Topics, with the markers -, * and +, a continuation of two lines, a continuation line indented by a tab, and a list under another heading that no rule reads. Each step is followed by its undo, so every step starts from the input. The first add into a body without the section is in no-section/.",
   "binding": "topics.fbl#topics",
   "input": "plan.md",

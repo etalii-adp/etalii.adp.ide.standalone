@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "The document hierarchical-requirement-references leaves after deleting REQ-0002, read through the same binding: the mentions that named it are kept as written and each is reported by std.mentions, a warning (DESL 0.2 sections 4.3 and 6.5; FR-039, FR-044), at the line where the mention stands: line 8, [REQ-0002] in ITEM-0001's description; line 18, the assessment about REQ-0002 (its about is a mention on a one-line attribute); line 20, [REQ-0002] in the detail of the assessment about ITEM-0002. The other mentions still name an entry: [REQ-0003] on line 18 and [ITEM-0003] on line 20. The title on line 9 and the link on line 10, both [REQ-0099], are still no mention and are not reported. Saving without an edit writes the bytes that were read.",
   "binding": "../../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "requirements.md",

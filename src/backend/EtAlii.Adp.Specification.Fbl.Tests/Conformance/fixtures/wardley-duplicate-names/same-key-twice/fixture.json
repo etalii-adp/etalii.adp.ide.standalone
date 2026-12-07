@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 8.6 (ordinal), FR-028, edge case 19: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/same-key-twice.owm at ad1a4680a, unchanged, with a registration and an identities file written here in the form the tool writes (its eleven kinds and keys are the Parity transcript's at that commit; the ids are this fixture's). Three components are named Tea: the second and third are keyed 'Tea', U+001F, the ordinal and a tab, so that none of them is 'Tea 2', the fourth component's own name; the two links User->Tea and the two notes 'Same words' are counted the same way in their kinds. A fourth Tea added with the id tea-4 is keyed with the ordinal 4, and its entry is written in the same edit, after the array's last item and laid out as it is, with RFC 8785's escapes; the undo removes the component and prunes its entry. An id DISL makes for an element read without an entry is random, so the fixture shows an entry's first write with an add, whose id the edit gives.",
   "binding": "../../../wardley-map.fbl#map",
   "input": "same-key-twice.adp",

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.11, section 9.3, FR-011: a container reading whose registration's view header names no view of etalii.adp.ide.standalone/src/diagrams/c4/backend/EtAlii.Adp.Diagram.C4.Tests/Fixtures/findings/view-without-key.dsl at ad1a4680a. The reading shows no view's content, so no statement of a view is read into the document's attributes, and no finding is reported; a placement is refused and nothing is written. The body's elements are not listed here: several are written without an identifier, and their ids are DISL's.",
   "binding": "../../../structurizr.fbl#workspace",
   "input": "views.adp",

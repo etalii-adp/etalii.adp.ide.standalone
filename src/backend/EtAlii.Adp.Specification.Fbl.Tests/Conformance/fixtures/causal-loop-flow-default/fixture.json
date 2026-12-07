@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Each property set back to its default: the file then states only what differs, and is the bytes it was before they were set.",
   "binding": "../../causal-loop-diagram.fbl#cld",
   "input": "flow-default.cld",

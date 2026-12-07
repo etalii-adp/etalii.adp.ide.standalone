@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Every kind of edit the agent activity diagram makes, on the read fixture's example: an element, a task, a reference drawn as a relation, a pinned position, a group state and the canvas switch, each added, set, cleared and removed, then all undone and one redone. Comments, the unknown key and every line no edit concerns stay byte for byte, with CRLF endings.",
   "binding": "../../../../definitions/diagrams/agent-activity-diagram.fbl#aad",
   "input": "one-day.aad",

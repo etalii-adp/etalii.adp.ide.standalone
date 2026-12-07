@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A timeline whose values a YAML reader would type otherwise (FBL 0.5, sections 4.1.5 and 5.2): labels yes, 1.0, 'null' and ~, ids 007 and \"12\", times no ISO reader takes, an empty end, a quoted row, a row that is no number and an empty row. Every label, id and time reads as it was written; the row that does not convert reads as its fallback with no finding; the reference written 7 does not name the element 007.",
   "binding": "../../timeline.fbl#timeline",
   "input": "written.tml",

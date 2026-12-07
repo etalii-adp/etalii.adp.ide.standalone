@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.9's grammar family (section 4.9) on Turtle with LF endings: two prefix directives, a resource over three lines with a comment above it, a resource with a trailing comment, and a statement with a blank-node subject that no rule reads. A set, a refused set, an add and a removal, each followed by its undo, so every step starts from the input. The partial reading of a body that does not parse is in w3c-turtle-grammar-partial/.",
   "binding": "../../w3c-turtle-grammar.fbl#turtle",
   "input": "people.ttl",

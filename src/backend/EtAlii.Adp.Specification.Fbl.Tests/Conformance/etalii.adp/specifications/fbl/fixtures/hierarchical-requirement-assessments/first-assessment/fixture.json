@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A requirement document, CRLF endings, without an Assessments heading: the section assessments does not exist, and the document reads no assessment and reports nothing (FBL 4.8, Sections).",
   "binding": "../../../../../definitions/designers/hierarchical-requirement.fbl#markdown",
   "input": "web-shop.md",

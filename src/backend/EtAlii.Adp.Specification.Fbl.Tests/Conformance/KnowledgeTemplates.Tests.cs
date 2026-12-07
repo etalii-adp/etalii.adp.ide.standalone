@@ -54,15 +54,16 @@ public class KnowledgeTemplatesTests
         var table = model.Elements.Single(element => element.Type == "Table");
         Assert.Equal("Cities", table.Attributes["name"]);
 
+        // The template mints the document id first (DED 0.3 envelope), then the property, then the view.
         var property = model.Elements.Single(element => element.Type == "Property");
-        Assert.Equal("property1", property.Id);
+        Assert.Equal("property2", property.Id);
         Assert.Equal("Name", property.Attributes["name"]);
         var written = property.Attributes.Values.Select(value => Convert.ToString(value, CultureInfo.InvariantCulture)?.ToLowerInvariant()).ToList();
         Assert.Contains("text", written);
         Assert.Contains("true", written);
 
         var view = model.Elements.Single(element => element.Type == "View");
-        Assert.Equal("view2", view.Id);
+        Assert.Equal("view3", view.Id);
     }
 
     [Theory]

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Document",
   "fbl": "0.3",
   "doc": "The board file of DISL 0.4's worked example (specifications/disl/work-board.dis). The view data the example keeps in the file (placements, groups, showArchived) is bound here as ordinary entries and keys; the specification's persistence.view.bind says what they are.",
   "bindings": {

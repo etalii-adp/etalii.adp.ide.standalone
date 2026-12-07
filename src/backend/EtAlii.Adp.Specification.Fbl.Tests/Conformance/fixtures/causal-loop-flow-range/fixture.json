@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "Values out of range are kept as written. The binding reads them; the definition's constraints report them and a flow page uses the nearest value in range.",
   "binding": "../../causal-loop-diagram.fbl#cld",
   "input": "flow-range.cld",

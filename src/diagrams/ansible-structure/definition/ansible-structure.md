@@ -29,7 +29,7 @@ Paths below are in [etalii.adp.ide.standalone](https://github.com/etalii-adp/eta
 - **What is delivered, and when.** The whole folder is read when it opens, and the session then narrows what it sends to the viewport: a view receives the nodes its viewport intersects, plus one hop of relation partners so that every drawn relation has both ends, plus every relation whose ends are both delivered; a relation without a target is delivered with its source. A change is diffed against what the connection holds and sent as removals and additions. Nothing folds and nothing is edited, so no group, ungroup or change delta is ever sent.
 - **What the plugin delivers.** Every node of the metamodel with the attributes `ansible-structure.dis` declares, among them a playbook's `plays` (one item per play, with `ordinal`, `name`, `hosts` and `line`) and an inventory's `groups` and `variableFolders`; every relation, resolved, with a relation whose target is missing or an expression delivered without a target (b7-missing-and-expression); and one finding per file that does not parse, with YamlDotNet's message less its position prefix as the reason. The ids, the derived attributes, every property row but an inventory's groups and variable folders, the other four codes' findings and the reparenting refusal come from the definition.
 
-The plugin is the module's reader (`AnsibleProjectReader`, `AnsibleYaml`, `AnsibleGraph`) behind the FBL contract, reading the files it is handed instead of the disk (standalone design, `AnsibleFolderPlugin`). Why it is a plugin is finding B1: a role is a folder with no file in it, its contents are counts, a playbook is a file whose whole top level has a shape, a task file is drawn only when something includes it, an inventory is YAML or else INI, and a target resolves by a collapsed relative path or not at all. None of these is a selector or a slot (FBL 11.5). How it reads, which no binding can state while the reader is a plugin:
+The plugin is the module's reader (`AnsibleProjectReader` and `AnsibleGraph`, reading YAML through the shared `PluginFileYaml`) behind the FBL contract, reading the files it is handed instead of the disk (standalone design, `AnsibleFolderPlugin`). Why it is a plugin is finding B1: a role is a folder with no file in it, its contents are counts, a playbook is a file whose whole top level has a shape, a task file is drawn only when something includes it, an inventory is YAML or else INI, and a target resolves by a collapsed relative path or not at all. None of these is a selector or a slot (FBL 11.5). How it reads, which no binding can state while the reader is a plugin:
 
 | What | Where it is looked for | How it is recognised |
 |---|---|---|
@@ -89,11 +89,11 @@ The requirements' draft of the binding has fifteen file rules. Eight of them mar
 
 Each is named for the gap it stands in for, and goes when its gap is closed (standalone design, *What remains in the module, and why*):
 
-- **`AnsibleFolderListing`** (gaps 1 and 2): that a folder exists, whether a file is there, the folders under one, how many files a folder holds without their bytes, and the bytes of a file that is a link, which FBL 10.2 never selects and the tool reads (B11, Q2).
+- **`AnsibleFolderListing`** (gaps 1 and 2): that a folder exists, whether a file is there, the folders under one, how many files a folder holds without their bytes, and the bytes of a file that is a link, which FBL 10.2 never selects and the tool reads (B11, Q2). Under ATD the reader learns all but the linked file's bytes from the folder's listing, which the binding's `body.listing` hands it (FBL 0.26).
 - **`AnsibleFindings`** (gaps 6 and 8): composes the sentence of `ansible.unreadable-yaml` as "'&lt;file>' is not readable YAML: &lt;reason>"; puts the findings in today's order; and passes on a `std.unparseable` only when it names a file of the folder, so that a folder FBL 10.3 would make an unreadable body opens empty with no finding (B5, Q2).
 - **`AnsibleInventoryRows`** (gap 7): the rows `ansible.group.<name>` and `ansible.vars.<name>` of an inventory.
 - **The reveal handler in `client/AnsibleCanvas.tsx`** (gap 9): double-click, Enter and Space.
-- **`AnsibleLayout`, `AnsibleMetrics`** (gap 10): the plugin's layout.
+- **`AnsibleLayout`, `AnsibleMetrics`** (gap 10): the plugin's layout. Under ATD the layout is `layout.rankedColumns`, and the node's width states `AnsibleMetrics`' measure: the name at 14 at the description's text metric, 12 a side, at least 72, while it is drawn at 13.
 
 ## What remains in the module, and why
 
@@ -102,7 +102,7 @@ Every type of the product project `backend/EtAlii.Adp.Diagram.AnsibleStructure/`
 | Type | Kept by |
 | --- | --- |
 | `AnsibleFolderPlugin` | The plugin reader of FBL 11.5 (finding B1): the reading the table above describes is no selector or slot. |
-| `AnsibleProjectReader`, `AnsibleYaml`, `AnsibleGraph` | The plugin's reading: the files the binding hands it, parsed with YamlDotNet (gap 3), and the relations resolved against what the folder holds. |
+| `AnsibleProjectReader`, `AnsibleGraph` | The plugin's reading: the files the binding hands it, parsed with YamlDotNet through the shared `PluginFileYaml` (gap 3), and the relations resolved against what the folder holds. |
 | The records and enums of `_Model/` (`AnsibleProject`, `AnsiblePlaybook`, `AnsiblePlay`, `AnsibleRole`, `AnsibleRoleContents`, `AnsibleTaskFile`, `AnsibleInventory`, `AnsibleInventoryGroup`, `AnsibleVariableFolder`, `AnsibleDirective`, `AnsibleDirectiveKind`, `AnsibleNode`, `AnsibleNodeKind`, `AnsibleEdge`, `AnsibleEdgeKind`, `AnsibleTargetResolution`) | What the plugin reads into, before it hands the model its elements (B1). |
 | `AnsibleFolderListing` | Gaps 1 and 2, and the linked file of Q2. |
 | `AnsibleFindings` | Gaps 6 and 8. |

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "FBL 0.12, section 4.9, FR-023: etalii.adp.ide.standalone/src/diagrams/wardley-map/backend/EtAlii.Adp.Diagram.WardleyMap.Tests/Fixtures/pipelines-both-forms.owm at ad1a4680a, unchanged. The pipeline of Kettle has its { on the line below it and owns that block, so its two components are its children; the legacy pipeline of Power, two numbers on its line, is read and opens nothing; Water's pipeline has an empty block. The body is opened alone, without a registration, so no id is stored and each element has the one DISL makes, which the fixture names but the reading does not compare.",
   "binding": "../../wardley-map.fbl#map",
   "input": "pipelines-both-forms.owm",

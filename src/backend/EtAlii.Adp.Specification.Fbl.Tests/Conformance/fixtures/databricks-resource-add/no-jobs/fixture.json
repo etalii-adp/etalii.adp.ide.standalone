@@ -1,5 +1,5 @@
 {
-  "$schema": "https://etalii.net/adp/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
+  "$schema": "https://akmeon.net/fbl/schema/0.1/fbl.schema.json#/$defs/Fixture",
   "doc": "A job added to a bundle whose resources hold pipelines and no jobs (databricks.fbl#configuration; FBL 0.14, section 6.2; spec 066, FR-039; finding B11). Its body is written here, as the case of finding B11 of etalii.adp.ide.standalone's databricks-disl-fbl requirements: a new resource kind goes at the end of resources in FBL, where the module wrote it directly under resources:, by the conversion's question Q1, defaulted to what FBL writes.",
   "binding": "../../../databricks.fbl#configuration",
   "input": "no-jobs.adp",
