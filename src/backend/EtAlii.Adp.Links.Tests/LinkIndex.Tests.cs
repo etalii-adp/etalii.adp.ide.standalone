@@ -229,5 +229,5 @@ public sealed class LinkIndexTests : IDisposable
     private string Held(params string[] relative) => Path.GetFullPath(_folder.Combine(relative)).Replace('\\', '/');
 
     private string? NameOf(string path, string elementId) =>
-        _index.WorkspaceOf(path)?.Document(path)?.Elements.Single(element => element.Id == elementId).ValueOf("name");
+        _index.WorkspaceOf(path)?.Document(path)?.Elements.SingleOrDefault(element => element.Id == elementId)?.ValueOf("name");
 }
